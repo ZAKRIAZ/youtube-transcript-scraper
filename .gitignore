@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets: keep your APIFY_TOKEN out of git
+.env
+.env.*
+
+# Your own exports
+*.csv
+*.jsonl
+transcripts*.json
+transcripts/
+output/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

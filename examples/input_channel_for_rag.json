@@ -1,0 +1,15 @@
+{
+  "urls": [
+    "@NASA"
+  ],
+  "maxVideosPerSource": 20,
+  "maxVideos": 20,
+  "languages": [
+    "en"
+  ],
+  "outputFormats": [
+    "text"
+  ],
+  "chunkSize": 2000,
+  "chunkOverlap": 200
+}

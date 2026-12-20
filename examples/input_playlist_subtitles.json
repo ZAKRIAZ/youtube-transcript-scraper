@@ -1,0 +1,11 @@
+{
+  "urls": [
+    "https://www.youtube.com/playlist?list=PL2aBZuCeDwlQiDSAaW1y0mOU8FC2f8v3g"
+  ],
+  "maxVideosPerSource": 3,
+  "outputFormats": [
+    "text",
+    "srt",
+    "vtt"
+  ]
+}

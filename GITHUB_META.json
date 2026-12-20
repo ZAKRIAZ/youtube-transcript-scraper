@@ -1,0 +1,20 @@
+{
+  "name": "youtube-transcript-scraper",
+  "description": "YouTube transcript scraper: transcripts and subtitles (text, SRT, VTT, RAG chunks) for videos, channels, playlists and searches. Python CLI for an Apify actor.",
+  "homepage": "https://apify.com/flash_scraper/youtube-transcript-scraper",
+  "topics": [
+    "youtube-transcript",
+    "youtube-transcripts",
+    "youtube-subtitles",
+    "youtube-captions",
+    "youtube-scraper",
+    "transcript",
+    "subtitles",
+    "srt",
+    "rag",
+    "llm",
+    "ai-agents",
+    "apify",
+    "python"
+  ]
+}

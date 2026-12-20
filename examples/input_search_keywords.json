@@ -1,0 +1,15 @@
+{
+  "urls": [],
+  "searchKeywords": [
+    "python tutorial",
+    "sourdough starter"
+  ],
+  "maxVideosPerSource": 5,
+  "maxVideos": 10,
+  "languages": [
+    "en"
+  ],
+  "outputFormats": [
+    "text"
+  ]
+}
